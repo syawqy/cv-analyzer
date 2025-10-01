@@ -1,0 +1,57 @@
+SARAH CHEN
+Senior Full-Stack Developer
+Email: sarah.chen@email.com
+Phone: +1-555-0123
+Location: San Francisco, CA
+LinkedIn: linkedin.com/in/sarahchen
+
+PROFESSIONAL SUMMARY
+Experienced full-stack developer with 6+ years specializing in React, Node.js, and cloud technologies. Expert in building scalable e-commerce platforms, microservices architecture, and implementing CI/CD pipelines. Strong background in agile development, team leadership, and delivering high-performance web applications.
+
+TECHNICAL SKILLS
+• Frontend: React, TypeScript, JavaScript, HTML5, CSS3, Redux, Next.js
+• Backend: Node.js, Express.js, Python, RESTful APIs, GraphQL
+• Databases: PostgreSQL, MongoDB, Redis
+• Cloud & DevOps: AWS (EC2, S3, RDS, Lambda), Docker, Kubernetes, Jenkins
+• Testing: Jest, Cypress, Unit Testing, Integration Testing
+• Tools: Git, GitHub Actions, Webpack, npm, Postman
+
+PROFESSIONAL EXPERIENCE
+
+Senior Full-Stack Developer | TechCorp Solutions | 2021 - Present
+• Led development of microservices-based e-commerce platform serving 100K+ users
+• Implemented React frontend with TypeScript, reducing bugs by 40%
+• Built Node.js backend APIs with PostgreSQL database, achieving 99.9% uptime
+• Deployed applications on AWS using Docker containers and Kubernetes orchestration
+• Established CI/CD pipelines with GitHub Actions, reducing deployment time by 60%
+• Mentored 3 junior developers and conducted code reviews
+
+Full-Stack Developer | StartupXYZ | 2019 - 2021
+• Developed responsive web applications using React and Node.js
+• Integrated third-party payment systems and APIs
+• Optimized database queries, improving application performance by 35%
+• Collaborated with cross-functional teams using Agile methodologies
+
+Junior Developer | WebDev Inc | 2018 - 2019
+• Built frontend components using React and JavaScript
+• Assisted in backend development with Node.js and Express
+• Participated in daily standups and sprint planning
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, Berkeley | 2014 - 2018
+GPA: 3.7/4.0
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect - Associate (2022)
+• Certified Kubernetes Administrator (2021)
+
+PROJECTS
+• E-commerce Platform: Led team of 5 developers to build scalable online marketplace
+• Real-time Chat Application: Built using React, Node.js, and WebSocket technology
+• Task Management System: Developed full-stack application with user authentication
+
+LANGUAGES
+• English (Native)
+• Mandarin (Fluent)
+• Spanish (Conversational)

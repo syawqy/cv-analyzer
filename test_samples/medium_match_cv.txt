@@ -1,0 +1,62 @@
+MICHAEL RODRIGUEZ
+Frontend Developer
+Email: michael.rodriguez@email.com
+Phone: +1-555-0456
+Location: Austin, TX
+LinkedIn: linkedin.com/in/michaelrodriguez
+
+PROFESSIONAL SUMMARY
+Creative frontend developer with 4 years of experience in building responsive web applications. Passionate about user experience design and modern JavaScript frameworks. Strong background in HTML, CSS, and React development with some exposure to backend technologies.
+
+TECHNICAL SKILLS
+• Frontend: React, JavaScript, HTML5, CSS3, SASS, Bootstrap
+• Basic Backend: Node.js (beginner level), Express.js (basic)
+• Databases: MySQL (basic), Firebase
+• Tools: Git, VS Code, Figma, Adobe XD
+• Testing: Basic unit testing with Jest
+• Design: UI/UX principles, responsive design
+
+PROFESSIONAL EXPERIENCE
+
+Frontend Developer | DesignTech Agency | 2021 - Present
+• Developed responsive websites using React and modern CSS
+• Collaborated with designers to implement pixel-perfect UI components
+• Optimized website performance and improved loading speeds by 25%
+• Worked on 15+ client projects ranging from corporate websites to small e-commerce sites
+• Maintained and updated existing WordPress websites
+
+Junior Frontend Developer | WebStudio Pro | 2020 - 2021
+• Built interactive web components using vanilla JavaScript and jQuery
+• Converted PSD designs to responsive HTML/CSS layouts
+• Assisted in basic React component development
+• Participated in client meetings and requirement gathering
+
+Web Developer Intern | LocalBiz Solutions | 2019 - 2020
+• Created simple business websites using HTML, CSS, and JavaScript
+• Learned basic WordPress development and customization
+• Helped with website maintenance and content updates
+
+EDUCATION
+Associate Degree in Web Development
+Austin Community College | 2017 - 2019
+GPA: 3.4/4.0
+
+CERTIFICATIONS
+• Responsive Web Design Certification - freeCodeCamp (2020)
+• JavaScript Algorithms and Data Structures - freeCodeCamp (2021)
+
+PROJECTS
+• Portfolio Website: Personal portfolio built with React and CSS animations
+• Restaurant Website: Responsive site for local restaurant with online menu
+• Weather App: Simple weather application using JavaScript and weather API
+• Todo List App: Basic task management app built with React
+
+LANGUAGES
+• English (Native)
+• Spanish (Native)
+
+ADDITIONAL SKILLS
+• Photography and photo editing
+• Basic graphic design
+• Social media management
+• Content writing
