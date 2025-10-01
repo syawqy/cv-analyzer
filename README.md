@@ -6,6 +6,7 @@ A FastAPI application that analyzes CVs and project portfolios using AI to provi
 
 - **File Upload**: Upload CV and project files (PDF, TXT, DOCX)
 - **AI Analysis**: Uses Google Gemini LLM for intelligent CV and project evaluation
+- **Job Description Processing**: Extract and store job requirements for enhanced CV matching
 - **Detailed Scoring**: Provides CV match rates and project deliverable scores
 - **Background Processing**: Asynchronous task processing
 - **Comprehensive Feedback**: Detailed feedback on technical skills, experience, and project quality
@@ -14,7 +15,7 @@ A FastAPI application that analyzes CVs and project portfolios using AI to provi
 
 ### Prerequisites
 - Python 3.8+
-- Google Gemini API key
+- Google Gemini API key (set as `GEMINI_API_KEY` in environment)
 
 ### Installation
 
@@ -30,12 +31,18 @@ pip install -r requirements.txt
 2. **Configure environment**:
 Create `.env` file:
 ```env
-GOOGLE_API_KEY=your_gemini_api_key_here
+GEMINI_API_KEY=your_gemini_api_key_here
 DATABASE_URL=sqlite:///./cv_analyzer.db
 UPLOAD_DIR=./uploads
 ```
 
-3. **Run the application**:
+3. **Setup job description (optional)**:
+```bash
+# Extract and store job description for better CV matching
+python job_desc_extractor.py
+```
+
+4. **Run the application**:
 ```bash
 # Start the worker (in one terminal)
 python celery_worker.py
@@ -96,9 +103,10 @@ curl "http://localhost:8000/task/1"
 ## Project Structure
 
 ```
-cv-analyzer/
+cv-analyzer-2/
 ├── main.py              # FastAPI application
 ├── cv_analyzer.py       # Core analysis logic
+├── job_desc_extractor.py # Job description processing and storage
 ├── celery_worker.py     # Background task processor
 ├── models.py            # Database models
 ├── schemas.py           # API schemas
@@ -120,3 +128,5 @@ cv-analyzer/
 - Supported formats: PDF, TXT, DOCX
 - Processing is asynchronous - check task status for results
 - Analysis uses Google Gemini AI for intelligent evaluation
+- Job description extraction creates a ChromaDB vector database for enhanced matching
+- Place your job description in `job_description.txt` before running the extractor
