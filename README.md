@@ -21,7 +21,7 @@ A FastAPI application that analyzes CVs and project portfolios using AI to provi
 
 1. **Clone and setup**:
 ```bash
-git clone <repository-url>
+git clone https://github.com/syawqy/cv-analyzer.git
 cd cv-analyzer
 python -m venv venv
 venv\Scripts\activate  # Windows
